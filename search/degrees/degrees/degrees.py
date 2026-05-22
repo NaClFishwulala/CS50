@@ -108,7 +108,7 @@ def shortest_path(source, target):
             if person_id not in visited:
                 queue_frontier.add(Node(person_id, node, movie_id))
 
-    raise NotImplementedError
+    return None
 
 
 def person_id_for_name(name):
